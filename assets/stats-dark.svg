@@ -9,26 +9,26 @@
   </g>
 
   <text x="34" y="52" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#f0a483">AT A GLANCE</text>
-  <text x="846" y="52" text-anchor="end" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#929b96">updated 2026-12-19</text>
+  <text x="846" y="52" text-anchor="end" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#929b96">updated 2026-12-20</text>
   <line x1="34" y1="66" x2="846" y2="66" stroke="#323835"/>
   
     <text x="34" y="112" font-family="Instrument Serif, Iowan Old Style, Palatino, Georgia, serif" font-size="42" fill="#f0efe9">38</text>
     <text x="34" y="134" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.9" fill="#929b96">STARS EARNED</text>
     <text x="237" y="112" font-family="Instrument Serif, Iowan Old Style, Palatino, Georgia, serif" font-size="42" fill="#f0efe9">40</text>
     <text x="237" y="134" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.9" fill="#929b96">PUBLIC REPOSITORIES</text>
-    <text x="440" y="112" font-family="Instrument Serif, Iowan Old Style, Palatino, Georgia, serif" font-size="42" fill="#f0efe9">6,756</text>
+    <text x="440" y="112" font-family="Instrument Serif, Iowan Old Style, Palatino, Georgia, serif" font-size="42" fill="#f0efe9">6,760</text>
     <text x="440" y="134" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.9" fill="#929b96">CONTRIBUTIONS (12 MO)</text>
     <text x="643" y="112" font-family="Instrument Serif, Iowan Old Style, Palatino, Georgia, serif" font-size="42" fill="#f0efe9">25</text>
     <text x="643" y="134" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.9" fill="#929b96">FOLLOWERS</text>
   <line x1="34" y1="150" x2="846" y2="150" stroke="#323835"/>
-  <rect x="34.00" y="168" width="341.62" height="9" rx="4.5" fill="#e34c26" opacity="0.9"/>
-    <rect x="377.62" y="168" width="198.52" height="9" rx="4.5" fill="#3572A5" opacity="0.9"/>
-    <rect x="578.14" y="168" width="184.32" height="9" rx="4.5" fill="#DA5B0B" opacity="0.9"/>
-    <rect x="764.46" y="168" width="42.26" height="9" rx="4.5" fill="#3178c6" opacity="0.9"/>
-    <rect x="808.72" y="168" width="9.80" height="9" rx="4.5" fill="#F05138" opacity="0.9"/>
-    <rect x="820.53" y="168" width="35.47" height="9" rx="4.5" fill="#df8b68" opacity="0.9"/>
+  <rect x="34.00" y="168" width="341.32" height="9" rx="4.5" fill="#e34c26" opacity="0.9"/>
+    <rect x="377.32" y="168" width="198.44" height="9" rx="4.5" fill="#3572A5" opacity="0.9"/>
+    <rect x="577.75" y="168" width="184.25" height="9" rx="4.5" fill="#DA5B0B" opacity="0.9"/>
+    <rect x="764.00" y="168" width="42.24" height="9" rx="4.5" fill="#3178c6" opacity="0.9"/>
+    <rect x="808.25" y="168" width="9.80" height="9" rx="4.5" fill="#F05138" opacity="0.9"/>
+    <rect x="820.05" y="168" width="35.95" height="9" rx="4.5" fill="#df8b68" opacity="0.9"/>
     <circle cx="38" cy="204" r="4" fill="#e34c26"/>
-    <text x="49" y="208" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#c4c8c2">HTML 42.1%</text>
+    <text x="49" y="208" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#c4c8c2">HTML 42.0%</text>
     <circle cx="129" cy="204" r="4" fill="#3572A5"/>
     <text x="140" y="208" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#c4c8c2">Python 24.4%</text>
     <circle cx="232.2" cy="204" r="4" fill="#DA5B0B"/>
